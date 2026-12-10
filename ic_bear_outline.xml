@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Simple bear-head outline only: intentionally no eyes, nose, mouth or facial details. -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#262626"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M22,28 C15,20 18,10 27,10 C34,10 39,16 40,22 C45,20 51,20 56,22 C57,16 62,10 69,10 C78,10 81,20 74,28 C81,35 85,44 85,55 C85,74 69,86 48,86 C27,86 11,74 11,55 C11,44 15,35 22,28 Z" />
+</vector>

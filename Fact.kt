@@ -1,0 +1,57 @@
+package in.weirddrop.app
+
+data class Fact(val subject: String, val title: String, val body: String, val source: String)
+
+object FactBank {
+    // Static, syllabus-linked revision facts. Verify primary references during exam preparation.
+    val facts = listOf(
+        Fact("POLITY", "The Constitution's source of authority",
+            "The Preamble declares that the people of India adopted, enacted and gave the Constitution to themselves.",
+            "Source: Constitution of India — Preamble"),
+        Fact("POLITY", "Fundamental Duties",
+            "Fundamental Duties are in Part IVA, Article 51A. They were added by the 42nd Constitutional Amendment Act, 1976.",
+            "Source: Constitution of India; 42nd Amendment Act, 1976"),
+        Fact("POLITY", "Money Bill",
+            "A Bill is a Money Bill only if it contains provisions dealing exclusively with matters listed in Article 110.",
+            "Source: Constitution of India — Article 110"),
+        Fact("HISTORY", "Permanent Settlement",
+            "The Permanent Settlement was introduced in Bengal in 1793 under Governor-General Lord Cornwallis.",
+            "Source: NCERT, Modern India"),
+        Fact("HISTORY", "Ashoka's inscriptions",
+            "Most of Ashoka's major rock edicts were composed in Prakrit and written in the Brahmi script; regional variations existed.",
+            "Source: Archaeological Survey of India; NCERT"),
+        Fact("GEOGRAPHY", "Western Ghats",
+            "The Western Ghats influence the Indian monsoon by forcing moist westerly winds to rise, producing orographic rainfall.",
+            "Source: NCERT, Fundamentals of Physical Geography"),
+        Fact("GEOGRAPHY", "Jet streams",
+            "Jet streams are narrow bands of strong winds in the upper troposphere and lower stratosphere that influence weather systems.",
+            "Source: IMD; NCERT, Fundamentals of Physical Geography"),
+        Fact("ECONOMY", "Repo rate",
+            "The repo rate is the rate at which the Reserve Bank of India lends short-term funds to banks against eligible collateral.",
+            "Source: Reserve Bank of India — Monetary Policy"),
+        Fact("ECONOMY", "Fiscal deficit",
+            "Fiscal deficit is the excess of total expenditure over total receipts, excluding debt receipts.",
+            "Source: Government of India, Union Budget documents"),
+        Fact("ENVIRONMENT", "Ramsar sites",
+            "The Ramsar Convention is an intergovernmental treaty for the conservation and wise use of wetlands.",
+            "Source: Ramsar Convention Secretariat"),
+        Fact("ENVIRONMENT", "Biodiversity hotspots",
+            "A biodiversity hotspot must have at least 1,500 endemic vascular plant species and have lost at least 70% of its original habitat.",
+            "Source: Conservation International"),
+        Fact("SCIENCE & TECH", "Lagrange points",
+            "Lagrange points are positions where the gravitational forces and orbital motion of two large bodies allow a small object to maintain a stable relative position.",
+            "Source: NASA"),
+        Fact("INTERNATIONAL RELATIONS", "UNCLOS",
+            "The United Nations Convention on the Law of the Sea establishes the legal framework governing uses of the oceans and their resources.",
+            "Source: United Nations — UNCLOS"),
+        Fact("ART & CULTURE", "Stupa architecture",
+            "A stupa is a mound-like structure traditionally associated with the enshrinement of relics and Buddhist commemorative practice.",
+            "Source: Archaeological Survey of India; NCERT"),
+        Fact("GOVERNANCE", "Social audit",
+            "A social audit enables people to examine and assess the implementation and outcomes of public programmes.",
+            "Source: Ministry of Rural Development; MGNREGA framework"),
+        Fact("ETHICS", "Probity in governance",
+            "Probity in public life emphasizes integrity, impartiality, accountability, transparency and adherence to ethical standards.",
+            "Source: Second Administrative Reforms Commission")
+    )
+}
